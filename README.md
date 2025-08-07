@@ -1,15 +1,26 @@
-# Food Delivery App Front-End React JS Project
+🍔 Food Delivery Web Application – ReactJS
+Description:
 
-- Smooth Scrolling
-- Smooth animations and effects
-- Change Menu Category
-- Add to cart & Remove from cart
-- View Cart
-- Proceed to payment
-- Website fully responsive
+A responsive and user-friendly food delivery web application built using ReactJS. The app allows users to browse food items, add them to a cart, and place orders. Designed with a clean interface and modern UI components, the project simulates a real-world food ordering experience.
 
-<img src='./screenshots/5.png'>
-<img src='./screenshots/1.png'>
-<img src='./screenshots/2.png'>
-<img src='./screenshots/3.png'>
-<img src='./screenshots/4.png'>
+Key Features:
+
+🛍️ Food Menu Listing: Display categorized food items with images, names, prices, and descriptions.
+
+🔍 Search & Filter: Easily find dishes by name or category.
+
+🛒 Cart Management: Add, remove, and update quantity of food items in the cart.
+
+🧾 Order Summary: View itemized cart details before placing an order.
+
+📱 Responsive Design: Optimized for mobile, tablet, and desktop devices.
+
+⚛️ Single Page Application: Smooth navigation using React Router.
+
+💅 Styling: CSS for a clean and modern look.
+
+Tech Stack:
+
+Frontend: ReactJS, React Router, Hooks, Context API
+
+Styling:  CSS Modules
